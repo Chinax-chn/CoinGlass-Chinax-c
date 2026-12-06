@@ -1,0 +1,18 @@
+{
+  "$schema": "../gen/schemas/desktop-schema.json",
+  "identifier": "default",
+  "description": "Capability for the CoinGlass windows, including the remote site",
+  "windows": ["main", "settings"],
+  "remote": {
+    "urls": ["https://*.coinglass.com", "http://cgset.localhost"]
+  },
+  "permissions": [
+    "core:default",
+    "core:window:allow-set-title",
+    "allow-sync-title",
+    "allow-get-settings",
+    "allow-save-settings",
+    "allow-open-settings-window",
+    "allow-recheck-address"
+  ]
+}
